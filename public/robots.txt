@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://imobiliariaterra.com.br/sitemap.xml
